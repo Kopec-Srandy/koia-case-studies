@@ -13,8 +13,7 @@ Each folder contains a `README.md` case study and a `case-study-assets/` directo
 | `koia-platform/` | KOIA Platform |
 | `hubky/` | HUBKY |
 | `creator-platform/` | Creator Platform Prototype |
-
-Product Fruits will be added later.
+| `product-fruits/` | Product Fruits |
 
 ## Usage
 
